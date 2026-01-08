@@ -1,0 +1,10 @@
+answersMd : LAB 6 Answers
+
+## Question 1 : What does res.render(view, data) do?
+res.render() renders an EJS template file and sends the resulting HTML to the client, passing data variables to the template.
+
+## Question 2 : What is the difference between <%= %> and <%- %>?
+<%= %> outputs escaped HTML (safe, prevents XSS attacks), while <%- %> outputs raw/unescaped HTML (used for including partials or trusted HTML).
+
+## Question 3 : Where does Express look for EJS templates?
+Express looks for EJS templates in the views/ folder (configured with app.set("views", path)).`
